@@ -1,0 +1,81 @@
+.kudos-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 16px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.kudos-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.kudos-card.hidden {
+  background: #fff5f5;
+  border-left: 4px solid #fc8181;
+}
+
+.kudos-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 0.875rem;
+}
+
+.kudos-from {
+  color: #667eea;
+  font-weight: 600;
+}
+
+.kudos-to {
+  color: #764ba2;
+  font-weight: 600;
+}
+
+.kudos-message {
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.kudos-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.kudos-time {
+  color: #999;
+  font-size: 0.875rem;
+}
+
+.hide-btn,
+.restore-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.hide-btn {
+  background: #fc8181;
+  color: white;
+}
+
+.hide-btn:hover {
+  background: #f56565;
+}
+
+.restore-btn {
+  background: #68d391;
+  color: white;
+}
+
+.restore-btn:hover {
+  background: #48bb78;
+}
